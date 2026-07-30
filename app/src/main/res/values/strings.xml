@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Student Profile</string>
+
+    <!-- Splash screen -->
+    <string name="splash_logo_desc">Application logo</string>
+    <string name="splash_loading">Loading…</string>
+
+    <!-- Login screen -->
+    <string name="login_heading">Sign in to continue</string>
+    <string name="login_username_hint">Username</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_remember_me">Remember me</string>
+    <string name="login_button">LOGIN</string>
+    <string name="login_error_username_short">Username must be at least 4 characters</string>
+    <string name="login_error_password_short">Password must be at least 6 characters</string>
+    <string name="login_error_form">Please correct the highlighted fields</string>
+
+    <!-- Home screen -->
+    <string name="home_avatar_desc">Profile picture</string>
+    <string name="home_default_user">Student</string>
+    <string name="home_greeting">Welcome, %1$s</string>
+    <string name="home_subtitle">BCA • Semester 8</string>
+    <string name="home_label_username">Username</string>
+    <string name="home_label_program">Program</string>
+    <string name="home_label_college">College</string>
+    <string name="home_value_program">Bachelor of Computer Applications</string>
+    <string name="home_value_college">NCIT</string>
+    <string name="home_logout_button">LOGOUT</string>
+</resources>

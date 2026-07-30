@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        Splash theme. The app bar is removed here through the theme
+        (parent = *.NoActionBar), not by hiding the bar in Java code.
+    -->
+    <style name="Theme.SampleApp.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/colorSplashBackground</item>
+    </style>
+
+    <!-- Label of a detail row on the Home screen -->
+    <style name="DetailLabel">
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:textColor">@color/colorTextSecondary</item>
+    </style>
+
+    <!-- Value of a detail row on the Home screen -->
+    <style name="DetailValue">
+        <item name="android:textSize">@dimen/text_value</item>
+        <item name="android:textColor">@color/colorTextPrimary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>
